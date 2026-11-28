@@ -16,6 +16,7 @@
 
 <img src="https://img.shields.io/badge/TransBnk-11M_training_records-FF6B00?style=for-the-badge&labelColor=111111"/>
 <img src="https://img.shields.io/badge/ConcurrentCache-3x_to_6x_read_throughput-FF6B00?style=for-the-badge&labelColor=111111"/>
+<br/>
 <img src="https://img.shields.io/badge/Vessel-constant_RAM_at_32_KB-FF6B00?style=for-the-badge&labelColor=111111"/>
 <img src="https://img.shields.io/badge/MUJ_fest_sites-~2,000_visitors-FF6B00?style=for-the-badge&labelColor=111111"/>
 
@@ -25,15 +26,17 @@
 
 ## whoami
 
-```ts
-const sarthak = {
-  studying:   "B.Tech CSE, Manipal University Jaipur (2024-2028)",
-  experience: ["SWE Intern @ Aditya Birla Money", "AI/ML Intern @ TransBnk"],
-  leading:    "Technical Secretary @ MUJ ACM Student Chapter",
-  strongest:  ["Python", "Java", "Go", "TypeScript"],
-  recent:     ["Vessel", "ConcurrentCache", "IntelliMed-AI"],
-  openTo:     ["SWE internships", "AI/ML internships", "Full-time roles"],
-};
+```console
+$ whoami
+sarthak routray
+
+$ cat profile.txt
+studying      B.Tech CSE, Manipal University Jaipur (2024-2028)
+experience    SWE Intern @ Aditya Birla Money, AI/ML Intern @ TransBnk
+leading       Technical Secretary @ MUJ ACM Student Chapter
+strongest     Python, Java, Go, TypeScript
+recent        Vessel, ConcurrentCache, IntelliMed-AI
+open to       SWE internships, AI/ML internships, full-time roles
 ```
 
 I build backend services, ML pipelines and full-stack products, and I care about how they behave under load. At Aditya Birla Money I built an AWS failover POC and a super app POC (Flutter, Spring Boot, 3 Astro mini-apps) that I demoed to the IT head. At TransBnk I built ML pipelines trained on about 11 million transaction records.
@@ -87,12 +90,12 @@ I build backend services, ML pipelines and full-stack products, and I care about
 
 <img src="https://streak-stats.demolab.com/?user=sarthakroutray&theme=transparent&hide_border=true&ring=FF6B00&fire=FF6B00&currStreakLabel=FF6B00&sideLabels=6E7681&sideNums=6E7681&currStreakNum=6E7681&dates=6E7681&stroke=6E7681" alt="Contribution streak"/>
 
-
 <br/><br/>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sarthakroutray/sarthakroutray/output/github-snake-dark.svg"/>
   <img alt="Contribution snake" src="https://raw.githubusercontent.com/sarthakroutray/sarthakroutray/output/github-snake.svg"/>
 </picture>
+
 
 </div>
 
