@@ -87,13 +87,12 @@ I build backend services, ML pipelines and full-stack products, and I care about
 
 <img src="https://streak-stats.demolab.com/?user=sarthakroutray&theme=transparent&hide_border=true&ring=FF6B00&fire=FF6B00&currStreakLabel=FF6B00&sideLabels=6E7681&sideNums=6E7681&currStreakNum=6E7681&dates=6E7681&stroke=6E7681" alt="Contribution streak"/>
 
-<!-- SNAKE: uncomment after the snake workflow has run once
+
 <br/><br/>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sarthakroutray/sarthakroutray/output/github-snake-dark.svg"/>
   <img alt="Contribution snake" src="https://raw.githubusercontent.com/sarthakroutray/sarthakroutray/output/github-snake.svg"/>
 </picture>
--->
 
 </div>
 
