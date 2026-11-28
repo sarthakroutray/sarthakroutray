@@ -1,108 +1,72 @@
-# Sarthak Routray
+<!-- Header banner -->
+<div align="center">
 
-<h3 align="center">Building Intelligent Systems. Shipping Real-World Impact.</h3>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF6B00,100:111111&height=190&section=header&text=Sarthak%20Routray&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Backend%20%7C%20AI%2FML%20%7C%20Full-Stack&descAlignY=60&descSize=20" alt="Sarthak Routray" width="100%"/>
 
-<p align="center">
- Computer Science & Engineering @ Manipal University Jaipur <br/>
- AI/ML •  Full-Stack • Cybersecurity <br/><br/>
-<a href="https://sarthakroutray.vercel.app">
-<img src="https://img.shields.io/badge/Portfolio-FF6B00?style=for-the-badge&logo=vercel&logoColor=white"/>
+<a href="https://github.com/sarthakroutray">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=FF6B00&center=true&vCenter=true&width=720&lines=SWE+intern+%40+Aditya+Birla+Money;CS+undergrad+%40+Manipal+University+Jaipur;I+build+things+that+hold+up+under+load" alt="Typing intro"/>
 </a>
-</p>
+
+<br/>
+
+<a href="https://sarthakroutray.vercel.app"><img src="https://img.shields.io/badge/Portfolio-FF6B00?style=for-the-badge&logo=vercel&logoColor=white"/></a>
+<a href="https://linkedin.com/in/sarthak-routray-020583323"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:sarthak.routray2006@gmail.com"><img src="https://img.shields.io/badge/Email-111111?style=for-the-badge&logo=gmail&logoColor=FF6B00"/></a>
+
+</div>
 
 ---
 
-## About Me
+## About
 
-I’m a Computer Science student focused on building intelligent, scalable systems that solve real-world problems.
+CS undergrad at Manipal University Jaipur. I build backend services, ML pipelines and full-stack products, and I care about how they behave under load.
 
-I started with web development — crafting responsive and user-friendly applications — and evolved into AI/ML, where I’ve worked on projects that transform complex data into meaningful outcomes.
+Two internships so far: SWE at Aditya Birla Money (AWS failover POC, super app POC with Flutter and Spring Boot) and AI/ML at TransBnk (pipelines trained on about 11 million transaction records). Technical Secretary at the MUJ ACM Student Chapter, where I run code reviews and mentor the dev team.
 
-Now, I’m exploring cybersecurity and resilient architecture to ensure the systems I build are not only smart — but secure and production-ready.
-
-> Technology should not just work — it should scale, adapt, and create impact.
+Currently looking for SWE and AI/ML internships and full-time roles.
 
 ---
 
-## Connect With Me
+## What I've built
 
-<p align="left">
-<a href="https://linkedin.com/in/sarthak-routray-020583323">
-<img src="https://img.shields.io/badge/LinkedIn-FF6B00?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="https://instagram.com/sarthakroutray1809">
-<img src="https://img.shields.io/badge/Instagram-FF6B00?style=for-the-badge&logo=instagram&logoColor=white"/>
-</a>
-<a href="mailto:sarthak.routray2006@gmail.com">
-<img src="https://img.shields.io/badge/Email-FF6B00?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-</p>
+| Project | What it is | Stack |
+|---|---|---|
+| [**Vessel**](https://github.com/sarthakroutray/Vessel) | Asynchronous transactional email API. Attachments stream through 32 KB buffers, so RAM stays constant regardless of attachment size. Pluggable SMTP and Resend delivery, AES-256-GCM encryption at rest. | `Go` `Fiber` `Asynq` `Redis` `PostgreSQL` |
+| [**IntelliMed-AI**](https://github.com/sarthakroutray/IntelliMed-AI) | Medical document platform with role-based access and four independent AI services: handwriting OCR, medical NLP, chest X-ray classifier, lab report rule engine. On-device Flutter app runs ONNX models. | `FastAPI` `React` `Flutter` `PyTorch` `ONNX` |
+| [**ConcurrentCache**](https://github.com/sarthakroutray/ConcurrentCache) | Thread-safe in-memory cache with four locking strategies, per-entry TTL and a Spring Boot REST API. Segmented read/write locks hit 3x to 6x the read throughput of a global lock in JMH on 8 threads. 1,100+ tests. | `Java 17` `Spring Boot` `JMH` `Docker` |
+| [**Oneiros-26**](https://github.com/sarthakroutray/Oneiros-26) and [**ELICIT-25**](https://github.com/sarthakroutray/ELICIT-25) | MUJ's flagship cultural fest and tech fest websites, built with a team of 8 under the ACM chapter. Roughly 2,000 visitors combined. Live at [mujoneiros.in](https://mujoneiros.in). | `TypeScript` `React` `Three.js` |
 
 ---
 
----
+## Stack
 
-#  Tech Stack
+<div align="center">
 
-###  Languages
-<p>
-<img src="https://img.shields.io/badge/C-111111?style=for-the-badge&logo=c&logoColor=FF6B00"/>
-<img src="https://img.shields.io/badge/Java-111111?style=for-the-badge&logo=openjdk&logoColor=FF6B00"/>
-<img src="https://img.shields.io/badge/Python-111111?style=for-the-badge&logo=python&logoColor=FF6B00"/>
-<img src="https://img.shields.io/badge/JavaScript-111111?style=for-the-badge&logo=javascript&logoColor=FF6B00"/>
-<img src="https://img.shields.io/badge/SQL-111111?style=for-the-badge&logo=mysql&logoColor=FF6B00"/>
-</p>
+<img src="https://skillicons.dev/icons?i=py,java,go,ts,js,c&theme=dark" alt="Languages"/>
+<br/>
+<img src="https://skillicons.dev/icons?i=fastapi,spring,nodejs,express,react,nextjs,tailwind,flutter&theme=dark" alt="Frameworks"/>
+<br/>
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,docker,aws,git&theme=dark" alt="Data and infra"/>
+<br/>
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,numpy,pandas&theme=dark" alt="AI and ML"/>
 
----
-
-###  Web Development
-<p>
-<img src="https://img.shields.io/badge/React-111111?style=for-the-badge&logo=react&logoColor=FF6B00"/>
-<img src="https://img.shields.io/badge/TailwindCSS-111111?style=for-the-badge&logo=tailwind-css&logoColor=FF6B00"/>
-<img src="https://img.shields.io/badge/NodeJS-111111?style=for-the-badge&logo=node.js&logoColor=FF6B00"/>
-<img src="https://img.shields.io/badge/Express-111111?style=for-the-badge&logo=express&logoColor=FF6B00"/>
-<img src="https://img.shields.io/badge/FastAPI-111111?style=for-the-badge&logo=fastapi&logoColor=FF6B00"/>
-<img src="https://img.shields.io/badge/Three.js-111111?style=for-the-badge&logo=three.js&logoColor=FF6B00"/>
-</p>
+</div>
 
 ---
 
-###  Databases
-<p>
-<img src="https://img.shields.io/badge/MongoDB-111111?style=for-the-badge&logo=mongodb&logoColor=FF6B00"/>
-<img src="https://img.shields.io/badge/PostgreSQL-111111?style=for-the-badge&logo=postgresql&logoColor=FF6B00"/>
-</p>
+## GitHub
+
+<div align="center">
+
+<img height="170" src="https://stats-green-eight.vercel.app/api?username=sarthakroutray&hide_border=true&include_all_commits=true&count_private=true&bg_color=0D1117&title_color=FF6B00&text_color=C9D1D9&icon_color=FF6B00" alt="GitHub stats"/>
+<img height="170" src="https://stats-green-eight.vercel.app/api/top-langs/?username=sarthakroutray&hide_border=true&layout=compact&bg_color=0D1117&title_color=FF6B00&text_color=C9D1D9" alt="Top languages"/>
+
+</div>
 
 ---
 
-###  AI / ML
-<p>
-<img src="https://img.shields.io/badge/NumPy-111111?style=for-the-badge&logo=numpy&logoColor=FF6B00"/>
-<img src="https://img.shields.io/badge/Pandas-111111?style=for-the-badge&logo=pandas&logoColor=FF6B00"/>
-<img src="https://img.shields.io/badge/Scikit--Learn-111111?style=for-the-badge&logo=scikit-learn&logoColor=FF6B00"/>
-<img src="https://img.shields.io/badge/TensorFlow-111111?style=for-the-badge&logo=tensorflow&logoColor=FF6B00"/>
-<img src="https://img.shields.io/badge/Matplotlib-111111?style=for-the-badge&logo=matplotlib&logoColor=FF6B00"/>
-<img src="https://img.shields.io/badge/SciPy-111111?style=for-the-badge&logo=scipy&logoColor=FF6B00"/>
-</p>
----
+<div align="center">
 
-# 📊 GitHub Stats
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:111111,100:FF6B00&height=100&section=footer" width="100%" alt=""/>
 
-![](https://stats-green-eight.vercel.app/api?username=sarthakroutray&theme=midnight-purple&hide_border=true&include_all_commits=true&count_private=true)
-
-![](https://stats-green-eight.vercel.app/api/top-langs/?username=sarthakroutray&theme=midnight-purple&hide_border=true&layout=compact)
-
----
-
-##  Current Focus
-
-- Production-grade AI systems  
-- Secure backend architecture  
-- Intelligent automation tools  
-- Scalable full-stack applications  
-
----
-
-<p align="center">
- Continuous Learning • Systems Thinking • Long-Term Impact
-</p>
+</div>
